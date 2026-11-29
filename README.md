@@ -21,9 +21,9 @@ I'm a Computer Science graduate interested in software development, cloud infras
 
 | Project | Description |
 |---|---|
-| [MotivaFit](https://github.com/Younes-22/MotivaFit) | AI-powered fitness and nutrition application built with Flutter, Firebase and external APIs |
 | [AdminForge](https://github.com/Younes-22/adminforge-ecs-project) | Containerised application deployed on AWS ECS using Terraform and GitHub Actions |
 | [Vikunja EKS](https://github.com/Younes-22/vikunja-eks) | Kubernetes application deployment using AWS EKS, Terraform and GitOps |
+| [MotivaFit](https://github.com/Younes-22/MotivaFit) | AI-powered fitness and nutrition application built with Flutter, Firebase and external APIs |
 
 ### 📚 Currently Learning
 
